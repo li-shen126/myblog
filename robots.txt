@@ -1,6 +1,9 @@
 User-agent: *
-Disallow: /
-Allow: /$
-Allow: /posts/
+Allow: /
+Disallow: /404/
+Disallow: /search/
+
+User-agent: bingbot
+Allow: /
 
 Sitemap: https://www.0110330.xyz/sitemap-index.xml
